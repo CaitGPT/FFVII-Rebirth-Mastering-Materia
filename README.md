@@ -16,6 +16,8 @@ When a Materia reaches its top level, a new level-1 copy of it is added to your 
 We built this mod with Claude (Opus 5.5, in Claude Code), which also tested it in the running game through our test
 harness; the channel owner set the design and the scope.
 
+- Download: [Nexus Mods](https://www.nexusmods.com/finalfantasy7rebirth/mods/2596), or the zip on this repository's
+  Releases page.
 - How to install and use it: [docs/GUIDE.md](docs/GUIDE.md).
 - How it works, what was tested and the limits: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md).
 - How we built it, dead ends included: [docs/HOW-WE-BUILT-IT.md](docs/HOW-WE-BUILT-IT.md).
