@@ -18,6 +18,7 @@ harness; the channel owner set the design and the scope.
 
 - Download: [Nexus Mods](https://www.nexusmods.com/finalfantasy7rebirth/mods/2596), or the zip on this repository's
   Releases page.
+- Video: [the mod in action, then how we built it](https://www.youtube.com/watch?v=sE4J3OIGxPY).
 - How to install and use it: [docs/GUIDE.md](docs/GUIDE.md).
 - How it works, what was tested and the limits: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md).
 - How we built it, dead ends included: [docs/HOW-WE-BUILT-IT.md](docs/HOW-WE-BUILT-IT.md).
